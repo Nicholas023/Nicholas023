@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 248" width="1080" height="248" role="img" aria-labelledby="title desc">
+  <title id="title">Nik-60M · 预训练验证损失</title>
+  <desc id="desc">RTX 3050 Ti Laptop 4 GB。训练报告中五个评测点的步数和损失：6000 / 3.90128、10000 / 3.76076、13000 / 3.66741、20344 / 3.51862、24415 / 3.48803。</desc>
+  <defs>
+    <linearGradient id="base" x2="100%" y2="32%"><stop stop-color="#0f2432"/><stop offset="1" stop-color="#0b1724"/></linearGradient>
+    <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#62ead0" stop-opacity=".28"/><stop offset="1" stop-color="#62ead0" stop-opacity=".025"/></linearGradient>
+  </defs>
+  <rect width="1080" height="248" rx="18" fill="url(#base)"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" fill="#f3f8fc">
+    <g transform="translate(39,38)" fill="#76ead2"><rect y="8" width="5" height="8" rx="1"/><rect x="9" y="4" width="5" height="12" rx="1"/><rect x="18" width="5" height="16" rx="1"/></g>
+    <text x="76" y="53" fill="#76ead2" font-size="18" font-weight="600" letter-spacing="2.2">PRETRAINING</text>
+    <text x="35" y="124" font-size="65" font-weight="700" letter-spacing="-2.4">Nik-60M</text>
+    <text x="39" y="168" fill="#e1eaf2" font-size="24" font-weight="500">59.49M params · 1.2B tokens</text>
+    <text x="39" y="207" fill="#a1bace" font-size="19">RTX 3050 Ti Laptop  /  4 GB</text>
+    <path d="M429 38V210" stroke="#344a5c"/>
+    <text x="485" y="49" font-size="19" fill="#c4d4e1" font-weight="600" letter-spacing="1.6">VALIDATION LOSS</text>
+    <path d="M510 83.06H990" stroke="#365063" stroke-dasharray="3 6"/>
+    <path d="M510 130.15H990" stroke="#365063" stroke-dasharray="3 6"/>
+    <path d="M510 177.23H990" stroke="#365063" stroke-dasharray="3 6"/>
+    <path d="M510 82.76 L614.26 115.84 L692.46 137.82 L883.89 172.85 L990 180.05 V192H510Z" fill="url(#fill)"/>
+    <path d="M510 82.76 L614.26 115.84 L692.46 137.82 L883.89 172.85 L990 180.05" fill="none" stroke="#74ead1" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="510" cy="82.76" r="5.5" fill="#0e1e2c" stroke="#74ead1" stroke-width="3.5"/>
+    <circle cx="614.26" cy="115.84" r="5.5" fill="#0e1e2c" stroke="#74ead1" stroke-width="3.5"/>
+    <circle cx="692.46" cy="137.82" r="5.5" fill="#0e1e2c" stroke="#74ead1" stroke-width="3.5"/>
+    <circle cx="883.89" cy="172.85" r="5.5" fill="#0e1e2c" stroke="#74ead1" stroke-width="3.5"/>
+    <circle cx="990" cy="180.05" r="5.5" fill="#0e1e2c" stroke="#74ead1" stroke-width="3.5"/>
+    <g font-size="22" font-weight="600"><text x="533" y="89">3.901</text><text x="991" y="155" text-anchor="middle" fill="#82efda">3.488</text></g>
+    <g font-size="18" fill="#b2c5d5"><text x="486" y="220">6,000</text><text x="750" y="220" text-anchor="middle" letter-spacing="2">STEP</text><text x="1027" y="220" text-anchor="end">24,415</text></g>
+  </g>
+</svg>
